@@ -1,0 +1,6 @@
+/build/
+*.class
+.DS_Store
+/보고서/
+/실행검증계획.md
+/examples/
